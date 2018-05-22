@@ -1,0 +1,1 @@
+See the [README](https://github.com/Holt59/cakephp3-bootstrap-helpers/blob/master/README.md) and the [documentation](https://holt59.github.io/cakephp3-bootstrap-helpers/) for more details.
